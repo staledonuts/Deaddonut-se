@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lightning Void</title>
+  <meta name="description" content="Indie Game Development &amp; Devlog">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Lightning Void">
+  <meta property="og:description" content="Indie Game Development &amp; Devlog">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/odin.js"></script>
+  <script src="/js/main.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/">Lightning Void</a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="/" class="active">Home</a>
+      <a href="/devlog/">Devlog</a>
+      <a href="/media/">Media</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+<section class="hero-intro prose">
+<div class="wasm-stage"><canvas id="wasm-canvas" data-wasm="/wasm/showcase.wasm" aria-label="Interactive Odin WASM Canvas"></canvas></div>
+<h2 id="about-the-game">About the Game</h2>
+<p><strong>One ship. Relentless waves. High-voltage chaos.</strong></p>
+<p><strong>Lightning Void</strong> is a high-speed arcade twin-stick shooter where razor-sharp reflexes meet deep roguelite buildcrafting. Fight through neon arenas that ripple and warp beneath every explosion, collect XP, claim game-changing Boss Relics, and push your ship to the limit against escalating swarms and towering bosses.</p>
+<hr>
+<h4 id="craft-your-ultimate-build">Craft Your Ultimate Build</h4>
+<p>With <strong>29 distinct upgrades and Boss Relics</strong>, no two runs play the same. Stack synergies to turn your ship into an unstoppable force:</p>
+<ul>
+<li><strong>Transform your primary weapon:</strong> Swap your standard cannons for a piercing <em>Void Railgun</em> that vaporizes enemy shots, or unleash wing-launched <em>Swarm Missiles</em>.</li>
+<li><strong>Replace your Smart Bomb:</strong> Deploy a controllable <em>Singularity Core</em> gravity well, sweep-lock targets with orbital lightning from the <em>Arc Designator</em>, or absorb incoming bullets to fire back a scaled 360° barrage with <em>Counter Nova</em>.</li>
+<li><strong>Chain explosive synergies:</strong> Electrify the space between bullets with <em>Tesla Tether</em>, tear through enemies with <em>Electric Dash</em> or <em>Kinetic Stomp</em>, bounce shots off arena walls with <em>Ricochet Rounds</em>, and fly alongside a holographic <em>Echo Wingman</em>.</li>
+</ul>
+<h4 id="high-risk-high-reward-warp-portals">High-Risk, High-Reward Warp Portals</h4>
+<p>Every cleared arena puts the next decision in your hands. Play it safe—or dive into mutated arenas like <strong>Overcharge</strong>, <strong>Gravity Storm</strong>, <strong>Glass Cannon</strong>, <strong>Ion Storm</strong>, and <strong>Bullet Hell</strong> to trade extreme danger for score multipliers, extra lives, shields, and bonus upgrade choices.</p>
+<h4 id="10-unique-bosses-2-game-modes">10 Unique Bosses &amp; 2 Game Modes</h4>
+<ul>
+<li><strong>Campaign (7 Stages):</strong> An escalating gauntlet across shifting arena geometries—circles, triangles, rectangles, hexagons, capsules, and custom polygons—with curated enemy rosters and boss fights culminating in a showdown against one of three final bosses: <em>Nemesis</em>, <em>Seraphim-0</em>, or <em>Oblivion</em>.</li>
+<li><strong>Arcade &amp; Infinite Overdrive:</strong> Dynamic arenas, randomized enemy waves, and score-chasing. Take down the final boss, then push straight into <em>Infinite Mode</em> to see how far your build can survive.</li>
+</ul>
+<h4 id="built-for-speed-feel-and-precision">Built for Speed, Feel, and Precision</h4>
+<ul>
+<li><strong>Reactive Neon Grid &amp; HDR Visuals:</strong> Every dash, black hole, and detonation physically warps the arena's spring-physics grid.</li>
+<li><strong>Play Your Way:</strong> Full Keyboard &amp; Mouse and Gamepad support, including rumble feedback and customizable stick deadzones.</li>
+<li><strong>42 Steam Achievements</strong></li>
+</ul>
+</section>
+
+<section class="recent-devlogs">
+  <div class="section-header">
+    <h2>Latest Devlogs</h2>
+    <a class="view-all" href="/devlog/">View all &rarr;</a>
+  </div>
+  <div class="post-grid">
+    <article class="post-card">
+      <a class="post-card-link" href="/devlog/2026-12-07-welcome/">
+        <div class="post-card-body">
+          <time class="post-date" datetime="2026-12-07">2026-12-07</time>
+          <h3>Devlog #1: Temp</h3>
+          <p>Lightning Void.</p>
+          <div class="tag-list"><span class="tag">devlog</span><span class="tag">odin</span><span class="tag">sdl3</span><span class="tag">miniaudio</span><span class="tag">vulkan</span></div>
+        </div>
+      </a>
+    </article>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <span>Lightning Void</span>
+    <span class="muted">Built with Odin &amp; WebGL</span>
+  </div>
+</footer>
+
+<div id="lightbox" class="lightbox" hidden aria-modal="true" role="dialog">
+  <button type="button" class="lightbox-close" aria-label="Close image">&times;</button>
+  <img id="lightbox-img" src="" alt="">
+  <p id="lightbox-caption"></p>
+</div>
+</body>
+</html>
