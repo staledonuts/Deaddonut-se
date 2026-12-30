@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lightning Void — DeadDonut.se</title>
+  <meta name="description" content="Electric chaos.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Lightning Void">
+  <meta property="og:description" content="Electric chaos.">
+  <meta property="og:image" content="/assets/card_lightningvoid.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" as="image" href="/assets/bkg-lightningvoid.png" fetchpriority="high">
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/main.js" defer></script>
+</head>
+<body data-page-bg="/assets/bkg-lightningvoid.png" style="--page-bg-image: url('/assets/bkg-lightningvoid.png')">
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/">DeadDonut.se</a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="/">Home</a>
+      <a href="/blog/" class="active">Blog</a>
+      <a href="/media/">Media</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+<article class="post-article">
+  <a class="back-link" href="/blog/">&larr; Back to Blog</a>
+  <header class="post-header">
+    <h1>Lightning Void</h1>
+    <p class="post-summary">Electric chaos.</p>
+  </header>
+
+  <div class="prose">
+<figure class="media-figure media-youtube"><div class="video-embed"><iframe data-src="https://www.youtube-nocookie.com/embed/M6FL9dIUIrI" title="YouTube video" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><noscript><iframe src="https://www.youtube-nocookie.com/embed/M6FL9dIUIrI" title="YouTube video" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></noscript></div></figure>
+<p>This game was a early attempt to create a 2D game engine in C# and Raylib_cs. I got pretty far, but the codebase turned into a horrendous mess to work in. Too many ordering of execution issues and taught me the importance of the chain of responsibility. In that version of the game I managed to set up a:</p>
+<ul>
+<li>Particle systems:</li>
+<li>SIMD</li>
+<li>Json serialized emitters.</li>
+<li>Threaded</li>
+<li>A simpler ECS architecture</li>
+<li>Renderpipline with Shader management for 2D sprites.</li>
+<li>AOT focused engine.</li>
+</ul>
+<p>Mistakes were made, but knowledge was gained.</p>
+<p>I am currently re-writing the game in Odin and SDL3. You can download the current game version in the Downloads section This time the codebase is quite a bit easier to manage as I am not trying to be too fancy with how i handle Entities and Rendering.</p>
+<ul>
+<li>One Level container that i can empty by clearing the memory arena i am using for it.</li>
+<li>A simpler 2D particle system:</li>
+<li>Single Thread</li>
+<li>Minimal SIMD</li>
+<li>Hardcoded presets</li>
+</ul>
+<div class="protected-link-wrap align-center"><button type="button" class="protected-link-btn" data-pl="caQBmFyqp44I4DqGojxDSwv4J5K8agsCBfAQr1VVdHrh0xmiQFl8KO7dQLFHSWUg">Get Lightning Void test version on itch.io<span class="protected-link-arrow" aria-hidden="true">&#8599;</span></button></div>
+  </div>
+  <nav class="post-pagination" aria-label="Post navigation">
+    <a class="page-link" href="/blog/minecraftlegends/">&larr; Minecraft Legends Myths</a>
+    <a class="page-link" href="/blog/invincibledocseismicattacks/" data-prefetch-bg="/assets/bkg-docseismic.png">Invincibe - Doc Seismic Attacks! &rarr;</a>
+  </nav>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <span>DeadDonut.se</span>
+    <span class="muted">Built with Odin</span>
+  </div>
+</footer>
+
+<div id="lightbox" class="lightbox" hidden aria-modal="true" role="dialog">
+  <button type="button" class="lightbox-close" aria-label="Close image">&times;</button>
+  <img id="lightbox-img" src="" alt="">
+  <p id="lightbox-caption"></p>
+</div>
+</body>
+</html>

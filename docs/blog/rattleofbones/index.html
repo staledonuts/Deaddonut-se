@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rattle of bones — DeadDonut.se</title>
+  <meta name="description" content="This is one of my earliest tries of making a game. It is still somewhere in the back of my brain growing.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Rattle of bones">
+  <meta property="og:description" content="This is one of my earliest tries of making a game. It is still somewhere in the back of my brain growing.">
+  <meta property="og:image" content="/assets/card_rattleofbones.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" as="image" href="/assets/bkg-rob-godot.png" fetchpriority="high">
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/main.js" defer></script>
+</head>
+<body data-page-bg="/assets/bkg-rob-godot.png" style="--page-bg-image: url('/assets/bkg-rob-godot.png')">
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/">DeadDonut.se</a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="/">Home</a>
+      <a href="/blog/" class="active">Blog</a>
+      <a href="/media/">Media</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+<article class="post-article">
+  <a class="back-link" href="/blog/">&larr; Back to Blog</a>
+  <header class="post-header">
+    <h1>Rattle of bones</h1>
+    <p class="post-summary">This is one of my earliest tries of making a game. It is still somewhere in the back of my brain growing.</p>
+  </header>
+
+  <div class="prose">
+<h2 id="an-old-one">An old one.</h2>
+<blockquote><p>The dead rise, and the infamous Doctor Corpus is responsible! As you rise from your grave, a very annoyed 'Death' pushes a scythe upon you and goes on vacation. Not knowing who you are, you set out on an adventure to defeat Doctor Corpus and his army of medical abominations.</p></blockquote>
+<p>This is a project I started over 5 years ago, and it is still around in some capacity. Initially created in Unity, this Metroidvania is my love for the genre and pixel art made manifest.</p>
+<p>Now it is in Godot with a much better codebase, using a global shader variable to pick the game's palette!</p>
+<figure class="media-figure"><img src="../../media/screenshots/rob_palettepick.png" alt="RobScreenshot1." loading="lazy" data-lightbox="true"><figcaption>RobScreenshot1.</figcaption></figure>
+<p>I am using a specific set of grayscale colors as a lookup for the shader, which uses the global variable to return the correct colors.</p>
+<figure class="media-figure media-youtube"><div class="video-embed"><iframe data-src="https://www.youtube-nocookie.com/embed/fIje4NnTPAY" title="Video" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><noscript><iframe src="https://www.youtube-nocookie.com/embed/fIje4NnTPAY" title="Video" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></noscript></div><figcaption>Video</figcaption></figure>
+  </div>
+  <nav class="post-pagination" aria-label="Post navigation">
+    <a class="page-link" href="/blog/thatawfulspring/">&larr; That awful spring.</a>
+    <a class="page-link" href="/blog/minecraftlegends/">Minecraft Legends Myths &rarr;</a>
+  </nav>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <span>DeadDonut.se</span>
+    <span class="muted">Built with Odin</span>
+  </div>
+</footer>
+
+<div id="lightbox" class="lightbox" hidden aria-modal="true" role="dialog">
+  <button type="button" class="lightbox-close" aria-label="Close image">&times;</button>
+  <img id="lightbox-img" src="" alt="">
+  <p id="lightbox-caption"></p>
+</div>
+</body>
+</html>
