@@ -18,7 +18,7 @@
     document.addEventListener("click", (ev) => {
       const target = ev.target;
       if (target instanceof HTMLImageElement && target.dataset.lightbox === "true") {
-        imgEl.src = target.currentSrc || target.src;
+        imgEl.src = target.dataset.fullSrc || target.currentSrc || target.src;
         imgEl.alt = target.alt || "";
         capEl.textContent = target.alt || "";
         lightbox.hidden = false;
